@@ -385,8 +385,7 @@ export default {
         modules: {
           'executor.js': workerCode,
         },
-        // Allow fetch to MCP server (needed for tool calls)
-        // In production, you'd want to restrict this more
+        // Note: unrestricted for demo simplicity
         globalOutbound: undefined,
         env: {},
       };
