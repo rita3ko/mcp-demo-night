@@ -1,0 +1,9 @@
+# Cloudflare AI Gateway credentials
+# Set up at: https://dash.cloudflare.com/?to=/:account/ai/ai-gateway
+CF_ACCOUNT_ID="your-cloudflare-account-id"
+CF_GATEWAY_ID="your-gateway-id"
+CF_AIG_TOKEN="your-ai-gateway-token"
+
+# Fluma MCP server URL
+# Use localhost for local development, or your deployed worker URL
+FLUMA_MCP_URL="http://localhost:8788/sse"

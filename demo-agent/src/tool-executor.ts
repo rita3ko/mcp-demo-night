@@ -24,8 +24,6 @@ export class ToolExecutor extends WorkerEntrypoint<Record<string, unknown>> {
     const { functionName, args } = options;
     const mcpUrl = (this.ctx.props as { mcpUrl: string }).mcpUrl;
     
-    console.log(`[ToolExecutor] Calling ${functionName} with args:`, args);
-    
     // Make the MCP JSON-RPC call to Fluma
     const response = await fetch(mcpUrl.replace('/sse', '/mcp'), {
       method: 'POST',
